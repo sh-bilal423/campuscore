@@ -1,0 +1,17 @@
+# Environment & config
+.env
+*.env
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+
+# Security — never push setup file
+setup.php
+
+# Logs
+*.log
