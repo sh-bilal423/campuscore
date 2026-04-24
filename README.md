@@ -24,7 +24,7 @@ Includes separate portals for **Students**, **Teachers**, and **Admins**.
 2. Copy project to `C:\xampp\htdocs\campuscore\`
 3. Import `database.sql` in **phpMyAdmin**
 4. Visit `http://localhost/campuscore/setup.php` to set passwords
-5. Delete `setup.php` after setup ⚠️
+
 
 See **[GUIDE.md](GUIDE.md)** for full step-by-step instructions.
 
